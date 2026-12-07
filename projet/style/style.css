@@ -1,0 +1,123 @@
+/* page d'aceuil*/
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* navbar*/
+.logo {
+    width: 200px;
+    height: 56px;
+    position: relative;
+    left: 100px;
+}
+
+.btn-light {
+    border-radius: 50px;
+    padding: 10px 25px;
+    transition: 0.3s;
+
+}
+
+.span {
+    color: whitesmoke;
+}
+
+.btn-light:hover {
+    background-color: #FABF32;
+
+    border-color: #FABF32;
+
+    border-radius: 50px;
+
+}
+
+/*main*/
+
+
+
+.txt {
+    position: relative;
+    top: 170px;
+    margin: 10px;
+}
+
+.t {
+    position: relative;
+    left: 300px;
+    font-size: 56px;
+}
+
+.h {
+    font-family: 'Playfair Display', serif
+}
+.hero {
+    width: 100%;
+    height: 100vh;
+    min-height: 100vh;
+    display: flex;
+    background-image: url("../img/img1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.services {
+    position: relative;
+    top: 40px;
+    left: 90px;
+    background: rgba(30, 20, 10, 0.35);
+   
+    backdrop-filter: blur(6px);
+ 
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid rgba(232, 181, 58, 0.2);
+   
+    border-radius: 40px;
+    height: 60px;
+
+}
+
+.service {
+    flex: 1;
+    margin: 30px;
+    font-size: 15px;
+}
+
+.i {
+    position: relative;
+    bottom: 12px;
+    color: #FABF32;
+    padding: 10px;
+}
+
+.sp {
+    
+    position: relative;
+    bottom: 12px;
+    color:whitesmoke;
+}
+
+.service:not(:last-child) {
+  border-right: 2px solid #e8b53a;
+}
+/* Adaptation aux petits écrans */
+@media (max-width: 576px) {
+    .css-chart-container {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+
+    .chart-col {
+        min-width: 65px;
+    }
+
+    .chart-bar {
+        width: 35px;
+    }
+
+    .chart-label {
+        font-size: 10px;
+    }
+}

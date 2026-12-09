@@ -25,7 +25,7 @@ body {
 
 .btn-light:hover {
     background-color: #FABF32;
-
+    
     border-color: #FABF32;
 
     border-radius: 50px;
@@ -150,7 +150,7 @@ body {
     background-position: center;
     background-repeat: no-repeat;
 
-    width: 90%;
+    width: 100%;
     height: 600px;
     
 }
@@ -182,6 +182,7 @@ body {
     color: whitesmoke;
     text-align: center;
 }
+
 .gallery-grid {
     display: grid;
     gap: 1.5rem; 
@@ -225,21 +226,44 @@ body {
 
 
 
+/* avis de client*/
+.avis-card {
+    background-color: #101010;
+    width: 350px;
+    min-height: 200px;
+    border-radius: 20px;
+    padding: 20px;
+    transition: 0.3s;
+}
 
+.avis-stars {
+    color: #FABF32;
+}
 
+.avis-name {
+    color: #FABF32;
+}
 
+.avis-card:hover {
+    transform: translateY(-8px);
+    border: 1px solid #FABF32;
+    box-shadow: 0 5px 15px rgba(250,191,50,0.2);
+}
+/* boutton up */
+.btn-up {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    color:  #FABF32 !important;
+    background-color: black;
+    
+    border: 1px solid #FABF32;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    
 
-
-
-
-
-
-
-
-
-
-
-
+}
 
 
 /*footer*/
@@ -292,3 +316,45 @@ body {
 }
 
 
+/*page contact*/
+
+/* Contact section */
+
+.hero4 {
+    
+    background-image: url("../img/bgcontact.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 650px;
+}
+
+/* Gold lines */
+
+.gold-line {
+    width: 120px;
+    height: 2px;
+    background-color: #FABF32;
+}
+.log{
+    color: #FABF32;
+}
+
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .contact-box {
+        width: 90%;
+    }
+
+    .contact-heading {
+        font-size: 42px;
+    }
+
+    .gold-line {
+        width: 65px;
+    }
+}

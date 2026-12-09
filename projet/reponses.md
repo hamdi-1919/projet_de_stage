@@ -41,3 +41,17 @@ Personnalisation du Carousel par l'ajout d'une image ou d'une couleur d'arrière
 Création d'une galerie d'images (Gallery) contenant cinq images. Utilisation du CSS pour contrôler leur positionnement et leur disposition, avec l'ajout d'un effet de transition (Transition) au survol de la souris (Hover).
 
 Enfin, création et personnalisation du Footer, avec l'organisation de ses différents éléments et la définition de son style. 
+
+# 9/12/2026
+### Modifications du site
+
+- Réglage du background du carousel et de la galerie.
+- Ajout d'une section dédiée aux commentaires des clients, en utilisant des cards avec un arrière-plan personnalisé, ainsi que la modification des titres (taille et couleur).
+- Ajout d'un bouton « Back to Top » à la fin de la page, avec une position `fixed`, permettant de remonter rapidement en haut de la page lors du défilement.
+
+### Début de la création de la page Contact
+
+- Création de la navbar et du footer.
+- Ajout d'un arrière-plan et d'un titre dans la section principale (Main).
+- Création de deux boxes pour organiser le contenu de la page.
+- Préparation de la première box destinée au formulaire de contact.

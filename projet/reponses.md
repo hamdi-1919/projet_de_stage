@@ -55,3 +55,7 @@ Enfin, création et personnalisation du Footer, avec l'organisation de ses diff�
 - Ajout d'un arrière-plan et d'un titre dans la section principale (Main).
 - Création de deux boxes pour organiser le contenu de la page.
 - Préparation de la première box destinée au formulaire de contact.
+
+### 10/12/2026
+
+Création et amélioration de la page Contact : ajout de la section « Nos Coordonnées » contenant le numéro de téléphone, l'adresse email et l'adresse du magasin, avec des icônes Bootstrap de couleur dorée. Alignement des icônes et des textes pour obtenir une présentation organisée. Création du formulaire de contact avec les champs Nom, Email et Message, ainsi qu'un bouton « Envoyer le message ». Personnalisation du formulaire avec un design noir et doré, des bordures dorées et des icônes pour améliorer son apparence.

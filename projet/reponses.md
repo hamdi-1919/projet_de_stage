@@ -59,3 +59,14 @@ Enfin, création et personnalisation du Footer, avec l'organisation de ses diff�
 ### 10/12/2026
 
 Création et amélioration de la page Contact : ajout de la section « Nos Coordonnées » contenant le numéro de téléphone, l'adresse email et l'adresse du magasin, avec des icônes Bootstrap de couleur dorée. Alignement des icônes et des textes pour obtenir une présentation organisée. Création du formulaire de contact avec les champs Nom, Email et Message, ainsi qu'un bouton « Envoyer le message ». Personnalisation du formulaire avec un design noir et doré, des bordures dorées et des icônes pour améliorer son apparence.
+
+
+### 14/12/2026
+
+### Debut de la Création de la page a propos
+
+- Création de la barre de navigation (Navbar) avec les liens vers les différentes pages du site.
+- Création d'une section Hero avec une image d'arrière-plan, des titres et un bouton permettant d'accéder directement à la page `produit.html`.
+- Personnalisation du Hero avec CSS : positionnement des éléments, taille des textes, couleurs et dimensions du bouton.
+- Création d'une section contenant trois Cards pour présenter les différentes étapes de commande.
+- Personnalisation des Cards avec CSS : cadrage, positionnement, dimensions, couleurs et mise en forme du contenu.

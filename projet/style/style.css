@@ -465,4 +465,53 @@ body {
 
 
 
+/*page apropos*/
+.hero3{
+    background-image: url("../img/bg3.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 550px;
+}
+.aux{
+    color: whitesmoke;
+    text-align: center;
+    position: relative;
+    top:150px ;
+}
+.btn2{
+    position: relative;
+    top: 180px;
+    border-radius: 50px;
+    padding: 10px 25px;
+    text-decoration: none;
+    color: black;
+    background-color: #FABF32;
+    
+    border-color: #FABF32;
+    
+}
 
+/*comment commandeer */
+.liv-card {
+    background-color: #101010;
+    width: 350px;
+    min-height: 200px;
+    border-radius: 20px;
+    padding: 20px;
+    transition: 0.3s;
+}
+.etp {
+    color: #FABF32;
+}
+
+.par {
+    color: whitesmoke;
+}
+
+.liv-card:hover {
+    transform: translateY(-8px);
+    border: 1px solid #FABF32;
+    box-shadow: 0 5px 15px rgba(250,191,50,0.2);
+}

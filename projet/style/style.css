@@ -515,3 +515,25 @@ body {
     border: 1px solid #FABF32;
     box-shadow: 0 5px 15px rgba(250,191,50,0.2);
 }
+/*FAQ*/
+summary{
+    color: #FABF32;
+    font-size: 24px;
+}
+.faq{
+    position: relative;
+    left: 50px;
+    font-size: 18px;
+    color: whitesmoke;
+}
+
+.faq-item {
+    width: 70%;
+    height: 22%;
+    margin: 20px auto;
+    padding: 18px 25px;
+    border: 2px solid #FABF32;
+    border-radius: 10px;
+    background-color: #171717;
+    color: white;
+}

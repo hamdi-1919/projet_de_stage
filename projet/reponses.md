@@ -68,5 +68,10 @@ Création et amélioration de la page Contact : ajout de la section « Nos Coord
 - Création de la barre de navigation (Navbar) avec les liens vers les différentes pages du site.
 - Création d'une section Hero avec une image d'arrière-plan, des titres et un bouton permettant d'accéder directement à la page `produit.html`.
 - Personnalisation du Hero avec CSS : positionnement des éléments, taille des textes, couleurs et dimensions du bouton.
+
+
+### 16/12/2026
 - Création d'une section contenant trois Cards pour présenter les différentes étapes de commande.
 - Personnalisation des Cards avec CSS : cadrage, positionnement, dimensions, couleurs et mise en forme du contenu.
+- creation d'une section contenant trois questions FAQ 
+-Personnalisation avec css : cadrage, positionnement, dimensions, couleurs et mise en forme du contenu.

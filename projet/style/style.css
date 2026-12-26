@@ -159,72 +159,96 @@ body {
     top: 70px;
 }
 /* Gallery*/
-.hero3{
+
+.hero3 {
     background-image: url("../img/img15.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 
-    width: 90%;
-    height: 700px;
-    
+    width: 100%;
+    min-height: 650px;
+    padding: 10px 0 40px;
+    box-sizing: border-box;
 }
 
-.titre{
-    position: relative;
-    top: 10px;
+.titre {
+    margin-top: 10px;
     font-size: 45px;
     color: whitesmoke;
     text-align: center;
 }
-.minititre{
+
+.minititre {
     font-size: 20px;
     color: whitesmoke;
     text-align: center;
+    margin-bottom: 10px;
+}
+
+.recolte-gallery {
+    padding: 35px 0 0;
 }
 
 .gallery-grid {
     display: grid;
-    gap: 1.5rem; 
-    grid-template-columns: repeat(4, 1fr); 
-    grid-template-rows: repeat(2, 240px); 
+    gap: 18px;
 
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 200px);
 
-    grid-template-areas: 
-      "main main img2 img3"
-      "main main img4 img5";
-  }
+    grid-template-areas:
+        "main main img2 img3"
+        "main main img4 img5";
+}
 
- 
-  .item-main { grid-area: main; }
-  .item-2    { grid-area: img2; }
-  .item-3    { grid-area: img3; }
-  .item-4    { grid-area: img4; }
-  .item-5    { grid-area: img5; }
+.item-main { grid-area: main; }
+.item-2 { grid-area: img2; }
+.item-3 { grid-area: img3; }
+.item-4 { grid-area: img4; }
+.item-5 { grid-area: img5; }
 
- 
-  .gallery-item {
-    transition: transform 0.3s ease, shadow 0.3s ease;
-  }
+.gallery-item {
+    min-width: 0;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-  .gallery-item:hover {
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gallery-item:hover {
     transform: translateY(-5px);
-  }
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
 
-  .gallery-item figcaption {
-    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
-    font-size: 0.9rem;
-    font-weight: 500;
-    opacity: 0.9;
-    transition: opacity 0.3s ease;
-  }
+/* Responsive */
+@media (max-width: 768px) {
+    .hero3 {
+        min-height: auto;
+    }
 
-  .gallery-item:hover figcaption {
-    opacity: 1;
-  }
+    .titre {
+        font-size: 30px;
+    }
 
+    .minititre {
+        font-size: 15px;
+    }
 
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: 220px repeat(2, 150px);
 
+        grid-template-areas:
+            "main main"
+            "img2 img3"
+            "img4 img5";
+    }
+}
 
 /* avis de client*/
 .avis-card {
@@ -537,3 +561,33 @@ summary{
     background-color: #171717;
     color: white;
 }
+/* page produit */ 
+.hero4{
+    background-image: url("../img/bgpro.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    height: 800px;
+    
+}
+
+.btn4 {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 50px;
+    text-decoration: none;
+    color: black;
+    background-color: #FABF32;
+    border: 2px solid #FABF32;
+    transition: 0.3s;
+    text-align: center;
+}
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+

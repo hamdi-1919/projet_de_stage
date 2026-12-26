@@ -75,3 +75,15 @@ Création et amélioration de la page Contact : ajout de la section « Nos Coord
 - Personnalisation des Cards avec CSS : cadrage, positionnement, dimensions, couleurs et mise en forme du contenu.
 - creation d'une section contenant trois questions FAQ 
 -Personnalisation avec css : cadrage, positionnement, dimensions, couleurs et mise en forme du contenu.
+
+### 20/12/2026
+- Création de la page produit.html.
+- Ajout de la navbar et du footer pour garder la même structure que les autres pages du site.
+- Création d'une section Hero contenant une image en arrière-plan (background image).
+- Création d'une section contenant 4 cartes (Cards) présentant 4 produits.
+- Personnalisation du design avec CSS :
+  - Cadrage et positionnement des éléments.
+  - Réglage des dimensions (hauteur et largeur).
+  - Choix des couleurs.
+  - Mise en forme du contenu textuel.
+  - Organisation et espacement des éléments.

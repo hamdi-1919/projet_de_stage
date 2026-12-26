@@ -87,3 +87,9 @@ Création et amélioration de la page Contact : ajout de la section « Nos Coord
   - Choix des couleurs.
   - Mise en forme du contenu textuel.
   - Organisation et espacement des éléments.
+
+  ### 24/12/2026
+
+- Ajouter des cards pour présenter les différents produits.
+- Ajouter des boutons pour naviguer entre les différentes catégories de produits, chaque partie étant séparée.
+- Personnaliser les cards et les boutons avec CSS (couleurs, tailles, bordures ).
